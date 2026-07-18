@@ -28,9 +28,9 @@ assets:
   - {seq: 5, filename: KR4d0276_005.yaml, hash: 'sha256:508b1d706076bdbe23e001902fed4669cae6c1ab58861d2a59c4c44db8d03ab9'}
   - {seq: 6, filename: KR4d0276_006.yaml, hash: 'sha256:3a45cf9f5551bab63a291b4c538131ae1d156f3a93200bef693cbfdd6c7d8a3a'}
   markers:
-  - {seq: 0, role: markers, filename: assets/KR4d0276_000.markers.yaml, hash: 'sha256:2a807f74e1ae1b6236006da676704ee377fac0a3a6e9ae29e678b4bf95859d41'}
-  - {seq: 1, role: markers, filename: assets/KR4d0276_001.markers.yaml, hash: 'sha256:3fb16a37472dfc0b15cee03ffcbd0a4b03bf8ca5517f96c444295c482763590d'}
-  - {seq: 2, role: markers, filename: assets/KR4d0276_002.markers.yaml, hash: 'sha256:679a27becea71a1f6883c52ad502edd4bbf723e8b8c4e16d064491980049aa2e'}
+  - {seq: 0, role: markers, filename: assets/KR4d0276_000.markers.yaml, hash: 'sha256:0538847a1d9a3b10b37e7a81d74ec0f0764f9f4bb8f8538f44782579f572a8dd'}
+  - {seq: 1, role: markers, filename: assets/KR4d0276_001.markers.yaml, hash: 'sha256:ad213239b7d42b34c1e5163b1ad4fb08a3f74713a1a65da710ce4e09d9577478'}
+  - {seq: 2, role: markers, filename: assets/KR4d0276_002.markers.yaml, hash: 'sha256:f6c540f8d66539ef473e1f331d8255bbe2a972a6a997cabffd13286a5d8e5322'}
   - {seq: 3, role: markers, filename: assets/KR4d0276_003.markers.yaml, hash: 'sha256:d129e409a126b72cc2ca662424b9b89a227a77cc7ad464a8d39172bfda9c8a82'}
   - {seq: 4, role: markers, filename: assets/KR4d0276_004.markers.yaml, hash: 'sha256:40c4ad73a692d2ee26d01b6b219a75b6c974a94fb75ad4066971aee23c789a21'}
   - {seq: 5, role: markers, filename: assets/KR4d0276_005.markers.yaml, hash: 'sha256:8da4d8fab7a33692cfaa5744bdc9645e9f04c52ad88534b578bae38fe0c0c4df'}
@@ -106,7 +106,7 @@ table_of_contents:
   label: 卷六
   type: section
   level: 1
-hash: sha256:f526971635f6392826c3feedf5e09a7f42a7c4a99b67895695302d897fbe0a2e
+hash: sha256:f46c681278e3f0cddfa7f4ee3bf1034ebff2d94f1b06b8d5bb3f0c04789b2550
 mappings:
 - canonical_identifier: bkk:mapping/variant-fold-v1
   hash: sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20
